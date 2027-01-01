@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <!-- The defaults match those in ui/RainGlass.qml. -->
+  <group name="General">
+    <entry name="Language" type="String">
+      <label>Language of the settings page, see ui/i18n.js; empty means that of the system</label>
+      <default></default>
+    </entry>
+    <entry name="Image" type="String">
+      <label>Picture behind the glass; empty means the street that comes with it</label>
+      <default></default>
+    </entry>
+    <entry name="Window" type="String">
+      <label>Built-in window, see ui/windows.js; empty means no frame: rain on the whole screen</label>
+      <default></default>
+    </entry>
+    <entry name="LastWindow" type="String">
+      <label>The built-in window to return to from full screen</label>
+      <default></default>
+    </entry>
+    <entry name="Scenery" type="String">
+      <label>Another view outside the built-in window; empty means its own</label>
+      <default></default>
+    </entry>
+    <entry name="SceneryOutline" type="String">
+      <label>Where that view goes: [[x, y], ...] in fractions of the picture, as JSON</label>
+      <default></default>
+    </entry>
+    <entry name="frost" type="Double">
+      <label>Frosted glass</label>
+      <default>0.35</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="mist" type="Double">
+      <label>Mist</label>
+      <default>0.5</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="dropAmount" type="Double">
+      <label>Number of drops</label>
+      <default>0.6</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="clustering" type="Double">
+      <label>Drop spread (even ↔ crowded)</label>
+      <default>0.6</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="dropSize" type="Double">
+      <label>Drop size</label>
+      <default>1.0</default>
+      <min>0.6</min>
+      <max>2</max>
+    </entry>
+    <entry name="rainAmount" type="Double">
+      <label>Running drops</label>
+      <default>0.5</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="flowSpeed" type="Double">
+      <label>Running speed</label>
+      <default>1.0</default>
+      <min>0.2</min>
+      <max>3</max>
+    </entry>
+    <entry name="streaks" type="Double">
+      <label>Rain outside</label>
+      <default>0.5</default>
+      <min>0</min>
+      <max>1</max>
+    </entry>
+    <entry name="wind" type="Double">
+      <label>Wind (left ↔ right)</label>
+      <default>0.35</default>
+      <min>-1</min>
+      <max>1</max>
+    </entry>
+    <entry name="tone" type="Double">
+      <label>Tone (cool ↔ warm)</label>
+      <default>0.0</default>
+      <min>-1</min>
+      <max>1</max>
+    </entry>
+  </group>
+</kcfg>

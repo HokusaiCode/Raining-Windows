@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [ { "Name": "HokusaiCode" }, { "Name": "Saya de Rohan" } ],
+        "Description": "Rain on a pane of frosted glass, laid over your picture",
+        "Description[de]": "Regen auf einer Milchglasscheibe vor Ihrem Bild",
+        "Description[fr]": "La pluie sur une vitre dépolie, devant votre image",
+        "Description[ja]": "お好きな画像の前に、雨に濡れたすりガラスを重ねます",
+        "Description[zh_TW]": "在您的圖片前覆蓋一片下著雨的毛玻璃",
+        "Icon": "weather-showers",
+        "Id": "io.github.hokusaicode.rainingwindows",
+        "Name": "Raining Windows",
+        "Name[zh_TW]": "雨窗",
+        "Version": "0.1",
+        "Website": "https://github.com/HokusaiCode/Raining-Windows"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
