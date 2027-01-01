@@ -9,6 +9,7 @@
         "Description[zh_TW]": "在您的圖片前覆蓋一片下著雨的毛玻璃",
         "Icon": "weather-showers",
         "Id": "io.github.hokusaicode.rainingwindows",
+        "License": "GPL-3.0-only",
         "Name": "Raining Windows",
         "Name[zh_TW]": "雨窗",
         "Version": "0.1",

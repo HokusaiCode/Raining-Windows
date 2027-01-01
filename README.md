@@ -7,7 +7,7 @@
 A live wallpaper for KDE Plasma 6. Rain runs down a window, and you choose the window, the weather, and the view outside.
 
 **Status**  
-First version. The default pane (your picture behind wet, frosted glass, with no window frame) works as a Plasma wallpaper.
+First version. All 50 built-in windows, your own pictures, and the replaceable view outside are ready to use.
 
 **Installation**
 
@@ -143,3 +143,6 @@ Heavier rain has bigger drops, and bigger drops fall faster. The falling rain fo
 
 **Planned settings**  
 Window style, frosted glass, rain strength, drop density, drop size, the view outside (your own picture works too), and a cool-to-warm tone.
+
+**License**  
+The code is under the [GNU General Public License, version 3](LICENSE). The pictures are not covered by it.
