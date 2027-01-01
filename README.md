@@ -145,4 +145,6 @@ Heavier rain has bigger drops, and bigger drops fall faster. The falling rain fo
 Window style, frosted glass, rain strength, drop density, drop size, the view outside (your own picture works too), and a cool-to-warm tone.
 
 **License**  
-The code is under the [GNU General Public License, version 3](LICENSE). The pictures are not covered by it.
+The code is under the [GNU General Public License, version 3](LICENSE).
+
+The pictures (everything in `package/contents/images`, and the cover picture above) are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), with the full text in [package/contents/images/LICENSE](package/contents/images/LICENSE). You may share and change them if you credit HokusaiCode, do not use them commercially, and keep the same license.
